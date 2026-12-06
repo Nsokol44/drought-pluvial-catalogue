@@ -1,0 +1,54 @@
+OVERALL (4-class, county-seasons where both systems classifiable)
+n = 69950; agreement = 0.492; Cohen's kappa = 0.290
+spei_class    concurrent  drought_only  pluvial_only  neither
+sat_class                                                    
+concurrent          4406          3962          6877     2295
+drought_only        2980         12348          3545     3143
+pluvial_only        2550          1988         16157     3172
+neither              657          1558          2802     1510
+
+CONCURRENT-SPECIFIC
+both concurrent: 4406; satellite only: 13134; SPEI only: 6187; neither concurrent: 46223
+share of satellite-concurrent seasons also SPEI-concurrent: 0.251
+share of SPEI-concurrent seasons also satellite-concurrent: 0.416
+
+AGREEMENT BY YEAR
+          mean  count
+year                 
+2000  0.454616   2589
+2001  0.435165   2275
+2002  0.384415   2682
+2003  0.434111   2656
+2004  0.477867   2869
+2005  0.409667   2917
+2006  0.472005   2947
+2007  0.660447   3001
+2008  0.472824   2999
+2009  0.550850   2999
+2010  0.560531   3015
+2011  0.548687   3009
+2012  0.681289   3009
+2013  0.435231   3003
+2014  0.454545   2992
+2015  0.336109   3002
+2016  0.415498   2994
+2017  0.420912   2984
+2018  0.593260   2997
+2019  0.668475   2950
+2020  0.536141   3016
+2021  0.529861   3014
+2022  0.351907   3015
+2023  0.487069   3016
+
+AGREEMENT BY CENSUS DIVISION
+                        mean  count
+division                           
+East North Central  0.476270  10156
+East South Central  0.508227   8022
+Middle Atlantic     0.473944   3243
+Mountain            0.449056   6409
+New England         0.488510   1349
+Pacific             0.448241   2927
+South Atlantic      0.492834  12280
+West North Central  0.506705  14766
+West South Central  0.517411  10798

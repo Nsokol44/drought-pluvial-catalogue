@@ -1,0 +1,64 @@
+county-seasons classed (satellite): 69950
+with a crop-insurance book (loss costs defined): 61651
+with NFIP county-year coverage on disk: 14098
+
+== Loss cost, all causes ==
+              count      mean    median
+sat_class                              
+concurrent    15663  0.123184  0.072087
+drought_only  19243  0.136353  0.073613
+neither        5549  0.092109  0.050572
+pluvial_only  21196  0.101660  0.062246
+county fixed-effects contrasts vs 'neither' (n=61651 county-seasons):
+  concurrent: +0.02460 (SE 0.00190)
+  drought_only: +0.04397 (SE 0.00184)
+  pluvial_only: +0.00882 (SE 0.00182)
+
+== Loss cost, drought-cause bucket ==
+              count      mean    median
+sat_class                              
+concurrent    15663  0.051815  0.009107
+drought_only  19243  0.082024  0.024594
+neither        5549  0.033219  0.004264
+pluvial_only  21196  0.019951  0.000984
+county fixed-effects contrasts vs 'neither' (n=61651 county-seasons):
+  concurrent: +0.01375 (SE 0.00145)
+  drought_only: +0.04747 (SE 0.00140)
+  pluvial_only: -0.01560 (SE 0.00139)
+
+== Loss cost, moisture-cause bucket ==
+              count      mean    median
+sat_class                              
+concurrent    15663  0.028444  0.006312
+drought_only  19243  0.012681  0.001243
+neither        5549  0.025128  0.004327
+pluvial_only  21196  0.047450  0.015450
+county fixed-effects contrasts vs 'neither' (n=61651 county-seasons):
+  concurrent: +0.00693 (SE 0.00090)
+  drought_only: -0.01206 (SE 0.00087)
+  pluvial_only: +0.02400 (SE 0.00086)
+
+== NFIP paid claims (2019 $) ==
+              count          mean  median
+sat_class                                
+concurrent     3863  1.394609e+06     0.0
+drought_only   3547  3.807326e+05     0.0
+neither        1144  1.310545e+06     0.0
+pluvial_only   5544  2.393481e+06     0.0
+county fixed-effects contrasts vs 'neither' (n=14098 county-seasons):
+  concurrent: +129934.10638 (SE 1771860.92530)
+  drought_only: -858107.64787 (SE 1789944.98446)
+  pluvial_only: +1705384.60981 (SE 1710954.94202)
+
+== NFIP claim count ==
+              count       mean  median
+sat_class                             
+concurrent     3863  25.428682     0.0
+drought_only   3547  14.302791     0.0
+neither        1144  30.599650     0.0
+pluvial_only   5544  33.300325     0.0
+county fixed-effects contrasts vs 'neither' (n=14098 county-seasons):
+  concurrent: -1.18155 (SE 16.89947)
+  drought_only: -14.31078 (SE 17.07195)
+  pluvial_only: +12.31883 (SE 16.31857)
+
